@@ -14,6 +14,8 @@ Welcome to the funceble wiki !
   - [Tool](https://github.com/funilrys/funceble/wiki/Usage#tool)
 
 - [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
+
+- [How to contribute?](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F)
 - [Special Thanks & Contributors](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors)
 
   - [Special Thanks](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors#special-thanks)
