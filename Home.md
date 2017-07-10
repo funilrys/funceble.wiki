@@ -16,6 +16,12 @@ Welcome to the funceble wiki !
 - [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
 
 - [How to contribute?](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F)
+
+  - [Fix typography](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#fix-typography)
+  - [Suggest new Features](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#suggest-new-features)
+  - [Hack](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#hack-smile)
+  - [:warning:WARNING:warning:](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#warning-warning-warning)
+
 - [Special Thanks & Contributors](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors)
 
   - [Special Thanks](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors#special-thanks)
