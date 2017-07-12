@@ -2,16 +2,28 @@ Welcome to the funceble wiki !
 
 # Table of Content
 
-- [Status](https://github.com/funilrys/funceble/wiki/Status)
+- [Installation](https://github.com/funilrys/funceble/wiki/Installation)
 
-  - [ACTIVE](https://github.com/funilrys/funceble/wiki/Status#active)
-  - [INACTIVE](https://github.com/funilrys/funceble/wiki/Status#inactive)
-  - [INVALID](https://github.com/funilrys/funceble/wiki/Status#invalid)
+  - [Get the script](https://github.com/funilrys/funceble/wiki/Installation#get-the-script)
+
+    - [From GitHub](https://github.com/funilrys/funceble/wiki/Installation#from-github)
+    - [From release page](https://github.com/funilrys/funceble/wiki/Installation#from-release-page)
+
+  - [First step(s) after you get the script](https://github.com/funilrys/funceble/wiki/Installation#first-steps-after-you-get-the-script)
+
+    - [Test `funceble` execution](https://github.com/funilrys/funceble/wiki/Installation#test-funceble-execution)
+    - [Setup `funceble`](https://github.com/funilrys/funceble/wiki/Installation#setup-funceble)
 
 - [Usage](https://github.com/funilrys/funceble/wiki/Usage)
 
   - [Funceble](https://github.com/funilrys/funceble/wiki/Usage#funceble)
   - [Tool](https://github.com/funilrys/funceble/wiki/Usage#tool)
+
+- [Status](https://github.com/funilrys/funceble/wiki/Status)
+
+  - [ACTIVE](https://github.com/funilrys/funceble/wiki/Status#active)
+  - [INACTIVE](https://github.com/funilrys/funceble/wiki/Status#inactive)
+  - [INVALID](https://github.com/funilrys/funceble/wiki/Status#invalid)
 
 - [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
 
