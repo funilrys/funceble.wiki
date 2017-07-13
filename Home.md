@@ -27,6 +27,8 @@ Welcome to the funceble wiki !
 
 - [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
 
+- [Code of Conduct](https://github.com/funilrys/funceble/wiki/Code-of-Conduct)
+
 - [How to contribute?](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F)
 
   - [Fix typography](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#fix-typography)
