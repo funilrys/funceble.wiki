@@ -1,3 +1,17 @@
+Want to contribute ? Let us first thank you for your action!!
+
+:heart: :tada: :heart: :tada: 
+```
+.___________. __    __       ___      .__   __.  __  ___      _______.    __  
+|           ||  |  |  |     /   \     |  \ |  | |  |/  /     /       |   |  | 
+`---|  |----`|  |__|  |    /  ^  \    |   \|  | |  '  /     |   (----`   |  | 
+    |  |     |   __   |   /  /_\  \   |  . `  | |    <       \   \       |  | 
+    |  |     |  |  |  |  /  _____  \  |  |\   | |  .  \  .----)   |      |__| 
+    |__|     |__|  |__| /__/     \__\ |__| \__| |__|\__\ |_______/       (__) 
+```
+
+:heart: :tada: :heart: :tada: 
+
 There are many ways to contribute here's few way about how to contribute!
 
 # Fix typography
