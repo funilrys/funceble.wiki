@@ -30,7 +30,7 @@ $ wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/l
 ##### Get the latest `.tar.xz` and decompress into a directory named `funceble`
 
 ```shell
-$ mkdir funceble && wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/latest -O - | egrep '/.*/.*/funceble.*tar.xz' -o) && tar xvfJ funceble*.tar.xz --directory=funceble
+$ mkdir funceble && wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/latest -O - | egrep '/.*/.*/funceble.*tar.xz' -o) && tar xvfJ funceble*.tar.xz --directory=funceble && cd funceble
 ```
 
 ##### Get the latest `.7z` and decompress into a directory named `funceble`
