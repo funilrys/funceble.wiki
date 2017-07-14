@@ -5,6 +5,7 @@ The developer is an [Arch Linux](https://wiki.archlinux.org/index.php/Arch_is_th
 ## From Github
 
 Execute the following and go the next part
+
 ```shell
 $ git clone https://github.com/funilrys/funceble.git && cd funceble
 ```
@@ -94,6 +95,7 @@ Script executable  ✔
 
 awk installed  ✔
 curl installed  ✔
+expect installed  ✔
 sed installed  ✔
 sha512sum installed  ✔
 whois installed  ✔
@@ -104,7 +106,6 @@ The installation was successfully completed!
 You can now use the script with './funceble [-OPTIONS]' or learn how to use it with './funceble --help'
 ```
 
-If you get the same output,
-Congratulation :tada::tada: **Funceble** is now ready to be used!! :clap::clap:
+If you get the same output, Congratulation :tada::tada: **Funceble** is now ready to be used!! :clap::clap:
 
 If not, please fill an issue [here](https://github.com/funilrys/funceble/issues/new?title=`tool`%20not%20working%20correctly).
