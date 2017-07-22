@@ -25,6 +25,12 @@ Welcome to the funceble wiki !
   - [INACTIVE](https://github.com/funilrys/funceble/wiki/Status#inactive)
   - [INVALID](https://github.com/funilrys/funceble/wiki/Status#invalid)
 
+- [Update](https://github.com/funilrys/funceble/wiki/Update)
+
+  - [Check your version](https://github.com/funilrys/funceble/wiki/Update#check-your-version)
+  - [Update for version less or equal than 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-less-or-equal-than-132)
+  - [Update for version greater than 1.3.2](https://github.com/funilrys/funceble/wiki/Update/_edit#update-for-version-greater-than-132)
+
 - [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
 
 - [Code of Conduct](https://github.com/funilrys/funceble/wiki/Code-of-Conduct)
