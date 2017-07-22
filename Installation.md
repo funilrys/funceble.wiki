@@ -1,4 +1,27 @@
-The developer is an [Arch Linux](https://wiki.archlinux.org/index.php/Arch_is_the_best) user so all command here may not work correctly on macOS. If you find a better way or even another way for macOS please feel free to edit this wiki page.
+The developer is an [Arch Linux](https://wiki.archlinux.org/index.php/Arch_is_the_best) user so all command here may not work correctly on macOS. If you find a better way or even better another way for macOS please feel free to edit this wiki page or submit a new issue [here](https://github.com/funilrys/funceble/issues/new?title=[Wiki]Please%20Update%20Installation.md).
+
+--------------------------------------------------------------------------------
+
+# Table of content
+
+- [Get the script](https://github.com/funilrys/funceble/wiki/Installation#get-the-script)
+
+  - [From GitHub](https://github.com/funilrys/funceble/wiki/Installation#from-github)
+  - [From release page](https://github.com/funilrys/funceble/wiki/Installation#from-release-page)
+
+    - [Manual method](https://github.com/funilrys/funceble/wiki/Installation#manual-method)
+    - [Automatic mode](https://github.com/funilrys/funceble/wiki/Installation#automatic-mode)
+
+      - [Get the latest `.zip` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-zip-and-decompress-into-a-directory-named-funceble)
+      - [Get the latest `.tar.xz` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-tarxz-and-decompress-into-a-directory-named-funceble)
+      - [Get the latest `.7z` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-7z-and-decompress-into-a-directory-named-funceble)
+
+- [First step(s) after you get the script](https://github.com/funilrys/funceble/wiki/Installation#first-steps-after-you-get-the-script)
+
+  - [Test `funceble` execution](https://github.com/funilrys/funceble/wiki/Installation#test-funceble-execution)
+  - [Setup `funceble`](https://github.com/funilrys/funceble/wiki/Installation#setup-funceble)
+
+--------------------------------------------------------------------------------
 
 # Get the script
 
@@ -12,29 +35,27 @@ $ git clone https://github.com/funilrys/funceble.git && cd funceble
 
 ## From release page
 
-### Linux (and macOS ?)
-
-#### Manual method
+### Manual method
 
 1. Go to the last [release](https://github.com/funilrys/funceble/releases/latest) page
 2. Download the `.7z`,`.tar.xz` or `.zip`
-3. Decompress and continue to the next part
+3. Decompress and continue to the [next part](https://github.com/funilrys/funceble/wiki/Installation#first-steps-after-you-get-the-script)
 
-#### Automatic mode
+### Automatic mode
 
-##### Get the latest `.zip` and decompress into a directory named `funceble`into a directory named `funceble`
+#### Get the latest `.zip` and decompress into a directory named `funceble`
 
 ```shell
 $ wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/latest -O - | egrep '/.*/.*/funceble.*zip' -o) && unzip -d funceble funceble-v*.zip && cd funceble
 ```
 
-##### Get the latest `.tar.xz` and decompress into a directory named `funceble`
+#### Get the latest `.tar.xz` and decompress into a directory named `funceble`
 
 ```shell
 $ mkdir funceble && wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/latest -O - | egrep '/.*/.*/funceble.*tar.xz' -o) && tar xvfJ funceble*.tar.xz --directory=funceble && cd funceble
 ```
 
-##### Get the latest `.7z` and decompress into a directory named `funceble`
+#### Get the latest `.7z` and decompress into a directory named `funceble`
 
 ```shell
 $ wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/latest -O - | egrep '/.*/.*/funceble.*7z' -o) && 7za -x -ofunceble funceble*.7z && cd funceble
@@ -48,21 +69,24 @@ For this part, we admit that you are under the funceble directory and have _at l
 
 ```
 .
-|-- LICENSE
-|-- README.md
-|-- funceble
-|-- iana-domains-db
-|-- output
-|   |-- hosts
-|   |   |-- ACTIVE
-|   |   |-- INACTIVE
-|   |   `-- INVALID
-|   |-- logs
-|   |   |-- dateFormat
-|   |   |-- percentage
-|   |   `-- whois
-|   `-- splited
-`-- tool
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── funceble
+├── iana-domains-db
+├── LICENSE
+├── output
+│   ├── hosts
+│   │   ├── ACTIVE
+│   │   ├── INACTIVE
+│   │   └── INVALID
+│   ├── logs
+│   │   ├── dateFormat
+│   │   ├── noReferer
+│   │   ├── percentage
+│   │   └── whois
+│   └── splited
+├── README.md
+└── tool
 ```
 
 ## Test `funceble` execution
@@ -77,7 +101,7 @@ Please run the installation script first.
 You can run it with: /home/funilrys/Repository/funceble/tool -i
 ```
 
-If you get a similar output, Congratulation :tada::tada: **Funceble** is working perfectly you can continue!! :clap::clap:
+If you get a similar output, congratulation :tada::tada: **Funceble** is working perfectly you can continue to the [next part](https://github.com/funilrys/funceble/wiki/Installation#setup-funceble)!! :clap::clap:
 
 If not, please fill an issue [here](https://github.com/funilrys/funceble/issues/new?title=`funceble`%20not%20working%20correctly) or try to continue in order to try to locate where the problem is.
 
@@ -96,6 +120,7 @@ Script executable  ✔
 awk installed  ✔
 curl installed  ✔
 expect installed  ✔
+nslookup installed  ✔
 sed installed  ✔
 sha512sum installed  ✔
 whois installed  ✔
@@ -106,6 +131,6 @@ The installation was successfully completed!
 You can now use the script with './funceble [-OPTIONS]' or learn how to use it with './funceble --help'
 ```
 
-If you get the same output, Congratulation :tada::tada: **Funceble** is now ready to be used!! :clap::clap:
+If you get the same output, congratulation :tada::tada: **Funceble** is now ready to be used!! :clap::clap:
 
 If not, please fill an issue [here](https://github.com/funilrys/funceble/issues/new?title=`tool`%20not%20working%20correctly).
