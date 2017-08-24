@@ -16,7 +16,7 @@ The developer is an [Arch Linux](https://wiki.archlinux.org/index.php/Arch_is_th
       - [Get the latest `.tar.xz` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-tarxz-and-decompress-into-a-directory-named-funceble)
       - [Get the latest `.7z` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-7z-and-decompress-into-a-directory-named-funceble)
 
-- [First step(s) after you get the script](https://github.com/funilrys/funceble/wiki/Installation#first-steps-after-you-get-the-script)
+- [First steps](https://github.com/funilrys/funceble/wiki/Installation#first-steps)
 
   - [Test `funceble` execution](https://github.com/funilrys/funceble/wiki/Installation#test-funceble-execution)
   - [Setup `funceble`](https://github.com/funilrys/funceble/wiki/Installation#setup-funceble)
@@ -25,7 +25,7 @@ The developer is an [Arch Linux](https://wiki.archlinux.org/index.php/Arch_is_th
 
 # Get the script
 
-## From Github
+## From GitHub
 
 Execute the following and go the next part
 
@@ -63,7 +63,7 @@ $ wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/l
 
 --------------------------------------------------------------------------------
 
-# First step(s) after you get the script
+# First steps
 
 For this part, we admit that you are under the funceble directory and have _at least_ the following `tree` output.
 
