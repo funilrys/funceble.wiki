@@ -26,7 +26,14 @@ Welcome to the funceble wiki !
     - [From GitHub](https://github.com/funilrys/funceble/wiki/Installation#from-github)
     - [From release page](https://github.com/funilrys/funceble/wiki/Installation#from-release-page)
 
-  - [First step(s) after you get the script](https://github.com/funilrys/funceble/wiki/Installation#first-steps-after-you-get-the-script)
+      - [Manual method](https://github.com/funilrys/funceble/wiki/Installation#manual-method)
+      - [Automatic mode](https://github.com/funilrys/funceble/wiki/Installation#automatic-mode)
+
+        - [Get the latest `.zip` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-zip-and-decompress-into-a-directory-named-funceble)
+        - [Get the latest `.tar.xz` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-tarxz-and-decompress-into-a-directory-named-funceble)
+        - [Get the latest `.7z` and decompress into a directory named `funceble`](https://github.com/funilrys/funceble/wiki/Installation#get-the-latest-7z-and-decompress-into-a-directory-named-funceble)
+
+  - [First steps](https://github.com/funilrys/funceble/wiki/Installation#first-steps)
 
     - [Test `funceble` execution](https://github.com/funilrys/funceble/wiki/Installation#test-funceble-execution)
     - [Setup `funceble`](https://github.com/funilrys/funceble/wiki/Installation#setup-funceble)
