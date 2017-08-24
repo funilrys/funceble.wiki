@@ -3,8 +3,8 @@
 - [Check your version](https://github.com/funilrys/funceble/wiki/Update#check-your-version)
 - [Update for version less or equal to 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-less-or-equal-to-132)
 
-  - [Script from Git (Not GitHub Release(s) page(s))]()
-  - [Script from Release page]()
+  - [Script from Git (Not GitHub Release(s) page(s))](https://github.com/funilrys/funceble/wiki/Update#script-from-git-not-github-releases-pages)
+  - [Script from Release page](https://github.com/funilrys/funceble/wiki/Update#script-from-release-page)
 
 - [Update for version greater than 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-greater-than-132)
 
