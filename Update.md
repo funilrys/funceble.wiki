@@ -1,3 +1,13 @@
+# Table of Content
+
+- [Check your version](https://github.com/funilrys/funceble/wiki/Update#check-your-version)
+- [Update for version less or equal to 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-less-or-equal-to-132)
+
+  - [Script from Git (Not GitHub Release(s) page(s))]()
+  - [Script from Release page]()
+
+- [Update for version greater than 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-greater-than-132)
+
 # Check your version
 
 - If you execute and get the following, you are in a [version less or equal to 1.3.2](https://github.com/funilrys/funceble/wiki/_new#update-for-version-less-or-equal-than-132).
@@ -16,14 +26,14 @@
 
 # Update for version less or equal to 1.3.2
 
-## If you got the script from Git (NOT GitHub [Release(s) page(s)](https://github.com/funilrys/funceble/releases))
+## Script from Git (NOT GitHub [Release(s) page(s)](https://github.com/funilrys/funceble/releases))
 
 ```bash
 $ git checkout master
 $ git pull origin master
 ```
 
-## If you got the script from Release page
+## Script from Release page
 
 We consider that you have at least the following `tree` output and you are under the `funceble` directory
 
