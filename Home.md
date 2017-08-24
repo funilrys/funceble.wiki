@@ -2,6 +2,23 @@ Welcome to the funceble wiki !
 
 # Table of Content
 
+- [Code of Conduct](https://github.com/funilrys/funceble/wiki/Code-of-Conduct)
+- [Special Thanks & Contributors](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors)
+
+  - [Special Thanks](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors#special-thanks)
+  - [Contributors](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors#contributors)
+
+- [How to contribute?](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F)
+
+  - [Fix typography](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#fix-typography)
+  - [Suggest new Features](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#suggest-new-features)
+  - [Hack](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#hack-smile)
+  - [:warning:WARNING:warning:](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#warning-warning-warning)
+
+- [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
+
+--------------------------------------------------------------------------------
+
 - [Installation](https://github.com/funilrys/funceble/wiki/Installation)
 
   - [Get the script](https://github.com/funilrys/funceble/wiki/Installation#get-the-script)
@@ -29,22 +46,8 @@ Welcome to the funceble wiki !
 
   - [Check your version](https://github.com/funilrys/funceble/wiki/Update#check-your-version)
   - [Update for version less or equal to 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-less-or-equal-to-132)
-      - [Script from Git (Not GitHub Release(s) page(s))](https://github.com/funilrys/funceble/wiki/Update#script-from-git-not-github-releases-pages)
-      - [Script from Release page](https://github.com/funilrys/funceble/wiki/Update#script-from-release-page)
+
+    - [Script from Git (Not GitHub Release(s) page(s))](https://github.com/funilrys/funceble/wiki/Update#script-from-git-not-github-releases-pages)
+    - [Script from Release page](https://github.com/funilrys/funceble/wiki/Update#script-from-release-page)
+
   - [Update for version greater than 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-greater-than-132)
-
-- [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
-
-- [Code of Conduct](https://github.com/funilrys/funceble/wiki/Code-of-Conduct)
-
-- [How to contribute?](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F)
-
-  - [Fix typography](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#fix-typography)
-  - [Suggest new Features](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#suggest-new-features)
-  - [Hack](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#hack-smile)
-  - [:warning:WARNING:warning:](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#warning-warning-warning)
-
-- [Special Thanks & Contributors](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors)
-
-  - [Special Thanks](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors#special-thanks)
-  - [Contributors](https://github.com/funilrys/funceble/wiki/Special-Thanks-and-Contributors#contributors)
