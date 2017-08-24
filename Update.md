@@ -10,14 +10,14 @@
 
 # Check your version
 
-- If you execute and get the following, you are in a [version less or equal to 1.3.2](https://github.com/funilrys/funceble/wiki/_new#update-for-version-less-or-equal-than-132).
+- If you execute and get the following, you are in a [version less or equal to 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-less-or-equal-to-132).
 
   ```bash
   $ ./tool -v
   Unknown option: -v
   ```
 
-- If you execute and get the following, you are in a [version greater than 1.3.2](https://github.com/funilrys/funceble/wiki/_new#update-for-version-greater-than-132).
+- If you execute and get the following, you are in a [version greater than 1.3.2](https://github.com/funilrys/funceble/wiki/Update#update-for-version-greater-than-132).
 
   ```bash
   $ ./tool -v
