@@ -73,7 +73,7 @@ We consider that you have at least the following `tree` output and you are under
 ├── funceble
 ├── iana-domains-db
 ├── LICENSE
-├── outputthan
+├── output
 │   ├── hosts
 │   │   ├── ACTIVE
 │   │   ├── INACTIVE
