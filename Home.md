@@ -14,6 +14,7 @@ Welcome to the funceble wiki !
   - [Suggest new Features](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#suggest-new-features)
   - [Hack](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#hack-smile)
   - [:warning:WARNING:warning:](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#warning-warning-warning)
+  - [Conventions](https://github.com/funilrys/funceble/wiki/How-to-contribute%3F#conventions)
 
 - [Logic Representation](https://github.com/funilrys/funceble/wiki/Logic-Representation)
 
