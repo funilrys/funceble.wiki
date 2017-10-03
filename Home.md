@@ -64,6 +64,11 @@ Welcome to the funceble wiki !
     - [Usage under Funceble](https://github.com/funilrys/funceble/wiki/Source#usage-under-funceble-1)
     - [When do we get NSLOOKUP ?](https://github.com/funilrys/funceble/wiki/Source#when-do-we-get-nslookup-)
 
+  - [SPECIAL](https://github.com/funilrys/funceble/wiki/Source#special)
+
+    - [Short definition](https://github.com/funilrys/funceble/wiki/Source#short-definition-2)
+    - [When do we get SPECIAL ?](https://github.com/funilrys/funceble/wiki/Source#when-do-we-get-special-)
+
 - [Update](https://github.com/funilrys/funceble/wiki/Update)
 
   - [Check your version](https://github.com/funilrys/funceble/wiki/Update#check-your-version)
