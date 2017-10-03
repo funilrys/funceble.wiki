@@ -14,6 +14,11 @@ Funceble can return at the time we write this, 4 sources which are `IANA`,`NSLOO
   - [Usage under Funceble](https://github.com/funilrys/funceble/wiki/Source#usage-under-funceble-1)
   - [When do we get NSLOOKUP ?](https://github.com/funilrys/funceble/wiki/Source#when-do-we-get-nslookup-)
 
+- [SPECIAL](https://github.com/funilrys/funceble/wiki/Source#special)
+
+  - [Short definition](https://github.com/funilrys/funceble/wiki/Source#short-definition-2)
+  - [When do we get SPECIAL ?](https://github.com/funilrys/funceble/wiki/Source#when-do-we-get-special-)
+
 # IANA
 
 ## Short definition
