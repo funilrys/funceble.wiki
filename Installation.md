@@ -63,6 +63,8 @@ $ wget https://github.com/$(wget https://github.com/funilrys/funceble/releases/l
 
 --------------------------------------------------------------------------------
 
+**Please note that the following is valid for funceble > 1.4.0.**
+
 # First steps
 
 For this part, we admit that you are under the funceble directory and have _at least_ the following `tree` output.
