@@ -71,14 +71,23 @@ For this part, we admit that you are under the funceble directory and have _at l
 .
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
+├── dir-structure
 ├── funceble
 ├── iana-domains-db
 ├── LICENSE
 ├── output
+│   ├── domains
+│   │   ├── ACTIVE
+│   │   ├── INACTIVE
+│   │   └── INVALID
 │   ├── hosts
 │   │   ├── ACTIVE
 │   │   ├── INACTIVE
 │   │   └── INVALID
+│   ├── HTTP_Analytic
+│   │   ├── ACTIVE
+│   │   ├── POTENTIALLY_ACTIVE
+│   │   └── POTENTIALLY_INACTIVE
 │   ├── logs
 │   │   ├── dateFormat
 │   │   ├── noReferer
@@ -119,13 +128,22 @@ Script executable  ✔
 
 awk installed  ✔
 curl installed  ✔
+date installed  ✔
+echo installed  ✔
 expect installed  ✔
+head installed  ✔
 nslookup installed  ✔
 sed installed  ✔
 sha512sum installed  ✔
+tail installed  ✔
+touch installed  ✔
+tr installed  ✔
 whois installed  ✔
 
 Installation of working directory  ✔
+
+Update of iana-domains-db  ✔
+Creation of non existant files and directories  ✔
 
 The installation was successfully completed!
 You can now use the script with './funceble [-OPTIONS]' or learn how to use it with './funceble --help'
